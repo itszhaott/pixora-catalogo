@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo de pantallas LED</title>
+<meta name="claude:search" content="Catálogo bilingüe (español e inglés) de pantallas LED para eventos y espacios comerciales: gabinetes de renta, pitch fino, pantallas curvas y transparentes, módulos para interior y exterior, formatos a la medida. Diseño minimalista blanco con tipografía delgada, mucho espacio y fotos de producto grandes, estilo showroom. Product catalog, spec sheet, LED video wall brochure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e5e5ea,#2c2c2e);--acc:light-dark(#1d1d1f,#f5f5f7);--panel:light-dark(#f5f5f7,#161617);--onacc:light-dark(#ffffff,#0b0b0c);--blue:light-dark(#0066cc,#2997ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 "Inter",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html[lang=es] .en,html[lang=en] .es{display:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+b,strong{font-weight:500}
+h1,h2,h3{font-weight:300;line-height:1.08;letter-spacing:-0.025em;margin:0}
+h1{font-size:clamp(40px,6.2vw,72px)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:26px;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+section{padding:clamp(72px,11vw,140px) 0}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:60ch;margin:20px 0 0}
+
+header.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:24px;height:56px}
+.brand{font-weight:500;font-size:18px;letter-spacing:-0.01em;text-decoration:none;white-space:nowrap}
+.brand b{display:none}
+nav.scroll{display:flex;gap:26px;flex:1;justify-content:center;white-space:nowrap;scrollbar-width:none}
+nav a{text-decoration:none;font-size:13px;font-weight:400;color:var(--mute);padding:8px 0}
+nav a:hover{color:var(--ink)}
+.lang{display:flex;gap:2px;flex:none}
+.lang button{font:400 13px "Inter",sans-serif;background:none;color:var(--mute);border:0;padding:0 8px;height:36px;cursor:pointer;border-radius:8px}
+.lang button[aria-pressed=true]{color:var(--ink);font-weight:600}
+button:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:860px){nav.scroll{display:none}.bar .wrap{justify-content:space-between}}
+
+.hero{text-align:center;padding:clamp(64px,10vw,120px) 0 0}
+.hero .txt{max-width:900px;margin:0 auto;padding:0 20px}
+.hero .lead{margin:24px auto 0}
+.hero .pic{max-width:1180px;margin:clamp(56px,8vw,96px) auto 0;width:calc(100% - 40px);display:flex;justify-content:center;overflow-x:clip}
+.stage{width:min(88%,980px);display:flex;flex-direction:column;align-items:center}
+.wall,.refl{width:100%;aspect-ratio:2/1;position:relative;border-radius:3px;overflow:hidden}
+.wall{box-shadow:0 40px 120px -20px rgba(70,90,255,.35),0 20px 80px -30px rgba(255,90,60,.35)}
+.wall::before,.refl::before{content:"";position:absolute;inset:-40%;background:radial-gradient(38% 45% at 28% 42%,#ff5a36 0,rgba(255,90,54,0) 70%),radial-gradient(40% 50% at 72% 58%,#3d6bff 0,rgba(61,107,255,0) 72%),radial-gradient(30% 34% at 52% 24%,#ffcf6b 0,rgba(255,207,107,0) 70%),radial-gradient(34% 40% at 60% 88%,#b14dff 0,rgba(177,77,255,0) 70%),linear-gradient(125deg,#140b33,#071b44 60%,#020611);animation:drift 22s ease-in-out infinite alternate}
+.wall::after,.refl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55) 0 1px,transparent 1px) 0 0/calc(100%/12) 100%,linear-gradient(0deg,rgba(0,0,0,.55) 0 1px,transparent 1px) 0 0/100% calc(100%/6),radial-gradient(circle,transparent 0 .9px,rgba(0,0,0,.28) 1.3px) 0 0/4px 4px}
+.refl{margin-top:6px;margin-bottom:-36%;transform:scaleY(-1);opacity:.18;filter:blur(3px);-webkit-mask-image:linear-gradient(to top,#000,transparent 28%);mask-image:linear-gradient(to top,#000,transparent 28%)}
+@keyframes drift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(6%,-4%) rotate(8deg)}100%{transform:translate(-5%,5%) rotate(-6deg)}}
+@media(prefers-reduced-motion:reduce){.wall::before,.refl::before{animation:none}}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:56px auto 0;max-width:760px}
+.figs strong{display:block;font-weight:300;font-size:clamp(28px,3.4vw,40px);letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.figs span{font-size:14px;color:var(--mute)}
+.cta{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:36px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:999px;font-weight:400;font-size:16px;text-decoration:none;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:none;color:var(--blue);padding:0}
+.btn.ghost::after{content:" ›";white-space:pre}
+@media(max-width:600px){.figs{grid-template-columns:1fr;gap:20px}}
+
+.band,.dark,.alt{background:var(--panel);color:var(--ink)}
+.dark .lead,.band .lead{color:var(--mute);opacity:1}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;margin-top:64px}
+.stats strong{display:block;font-weight:200;font-size:clamp(48px,6.5vw,80px);line-height:1;letter-spacing:-0.04em}
+.stats span{font-size:15px;color:var(--mute);display:block;margin-top:10px}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:56px}
+.certs span{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 16px;font-weight:400;font-size:14px}
+.bullets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
+.bullets p{margin:0;font-size:15px;color:var(--mute)}
+.bullets b{display:block;font-size:17px;font-weight:500;color:var(--ink);margin-bottom:6px}
+@media(max-width:860px){.stats,.bullets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:56px 0 24px}
+.feat b{display:block;font-weight:400;font-size:22px;letter-spacing:-0.01em;line-height:1.2}
+.feat span{font-size:14px;color:var(--mute);display:block;margin-top:6px}
+@media(max-width:860px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pitch{margin-top:88px}
+.pitch-h{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.pitch-h h3{font-size:clamp(40px,5vw,60px);font-weight:200;letter-spacing:-0.03em}
+.pitch-h h3 em{font-style:normal}
+.pitch-h p{margin:0;color:var(--mute);font-size:15px}
+.cabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cab{display:flex;flex-direction:column;background:var(--panel);border-radius:22px;overflow:hidden}
+.cab .im{background:#fff;aspect-ratio:3/2}
+.cab .im img{width:100%;height:100%;object-fit:cover}
+.cab>div:last-child{padding:24px 28px 28px}
+.cab h4{margin:0 0 14px;font-weight:500;font-size:19px;letter-spacing:-0.01em}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;font-size:14px}
+dt{color:var(--mute)}dd{margin:0;font-weight:400}
+@media(max-width:760px){.cabs{grid-template-columns:1fr}}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 48px;margin-top:64px;padding:40px 0 0;list-style:none;border-top:1px solid var(--line);color:var(--mute);font-size:16px}
+.notes li{padding-left:18px;position:relative}
+.notes li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;background:var(--ink);border-radius:50%}
+@media(max-width:720px){.notes{grid-template-columns:1fr}}
+
+.fam{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.fam.rev .ph{order:2}
+.fam .ph{display:grid;gap:16px}
+#curvas .ph{grid-template-columns:1fr 1fr;gap:8px}#curvas .ph img:first-child{grid-column:1/-1;aspect-ratio:7/4}
+#curvas .ph img{aspect-ratio:1;object-fit:contain;border-radius:0;background:none;mix-blend-mode:multiply}
+:root[data-theme=dark] #curvas .ph img{mix-blend-mode:normal;border-radius:22px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #curvas .ph img{mix-blend-mode:normal;border-radius:22px}}
+.fam .ph img{width:100%;border-radius:22px;object-fit:cover;background:#fff}
+.fam ul{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:12px;color:var(--mute);font-size:16px}
+.fam li{padding-left:18px;position:relative}
+.fam li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;background:var(--ink);border-radius:50%}
+@media(max-width:860px){.fam{grid-template-columns:1fr}.fam.rev .ph{order:0}}
+
+.gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:72px;scrollbar-width:none}
+.gal figure{flex:0 0 min(82%,520px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+.galnav{display:flex;gap:10px;margin-top:16px;justify-content:flex-end}
+.galnav button{width:44px;height:44px;border-radius:50%;border:0;background:var(--panel);color:var(--ink);font-size:16px;cursor:pointer}
+
+.tabs{display:inline-flex;gap:4px;flex-wrap:wrap;margin:48px 0 24px;background:var(--bg);border-radius:999px;padding:4px;border:1px solid var(--line)}
+.tabs button{font:400 14px "Inter",sans-serif;min-height:40px;padding:0 18px;border-radius:999px;border:0;background:none;color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--bg);border-radius:18px;overflow:hidden}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);white-space:nowrap;font-weight:300}
+th{font-weight:500;color:var(--mute);font-size:12px}
+td:first-child{font-weight:500}
+tr:last-child td{border-bottom:0}
+.small{font-size:13px;color:var(--mute);margin-top:18px;max-width:80ch}
+.modpics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.modpics img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px}
+
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
+.more article{background:var(--panel);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.more article img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#fff}
+.more article div{padding:28px}
+.more h3{font-size:22px}
+.more p{margin:10px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:720px){.more{grid-template-columns:1fr}}
+#mas .more article{background:var(--panel)}
+
+.guide{display:grid;gap:14px;margin-top:56px}
+.guide .row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:center}
+.guide .d{font-weight:300;font-size:20px;color:var(--mute)}
+.guide .bar2{background:var(--panel);border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-left:3px solid var(--ink)}
+.guide .bar2 b{font-weight:500;font-size:18px}
+.guide .bar2 span{font-size:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;padding:0;list-style:none}
+.chips li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px}
+#mas .chips li{background:var(--panel);border-color:transparent}
+
+.flow{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:f;grid-column:1/-1}
+.flow li{counter-increment:f;position:relative;padding-top:44px}
+.flow li::before{content:counter(f);position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:13px;font-weight:500;background:var(--panel)}
+.flow li::after{content:"";position:absolute;top:15px;left:38px;right:-16px;height:1px;background:var(--line)}
+.flow li:last-child::after{display:none}
+.flow b{display:block;font-weight:500;font-size:16px;margin-bottom:6px}
+.flow span{font-size:14px;color:var(--mute)}
+.flow b span{font-size:16px;color:var(--ink)}
+@media(max-width:960px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li:nth-child(2)::after{display:none}}
+@media(max-width:560px){.flow{grid-template-columns:1fr;gap:0}.flow li{padding:0 0 24px 48px}.flow li::after{top:34px;left:15px;right:auto;bottom:4px;width:1px;height:auto}.flow li:nth-child(2)::after{display:block}.flow li:last-child::after{display:none}}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:start}
+.card{background:var(--bg);border-radius:22px;padding:32px}
+.card dl{font-size:16px;gap:14px 20px}
+.blank{color:var(--mute);border-bottom:1px solid var(--line);display:inline-block;min-width:12ch}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+footer{padding:32px 0 48px;font-size:12px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:12px}}
+.sectors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.sec{display:flex;flex-direction:column;gap:10px;padding:28px 24px;border:1px solid var(--line);border-radius:22px;text-decoration:none;color:var(--ink);background:var(--bg);min-height:240px}
+.sec:hover{border-color:var(--mute)}
+.sec small{font-size:13px;color:var(--mute);letter-spacing:.04em}
+.sec h3{margin:0;font-size:21px;font-weight:400}
+.sec p{margin:0;font-size:15px;color:var(--mute);flex:1}
+.sec span.go{font-size:14px;color:var(--blue)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
+.duo>div{background:var(--bg);border-radius:22px;padding:32px}
+.duo h3{margin:0;font-size:24px;font-weight:400}
+.duo h3 em{font-style:normal;color:var(--mute);font-size:16px;margin-left:8px}
+.duo ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:var(--mute);font-size:15px}
+.duo li{padding-left:16px;position:relative}
+.duo li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:5px;background:var(--ink);border-radius:50%}
+.duo .use{margin-top:20px;font-size:14px;color:var(--mute)}
+.duo .use b{color:var(--ink);font-weight:500}
+#faq{border-top:1px solid var(--line)}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:48px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;padding:18px 32px 18px 0;font-size:17px;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:22px;font-weight:200;color:var(--mute)}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin:0 0 20px;color:var(--mute);font-size:15px;max-width:60ch}
+.quote{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--mute);font-size:15px}
+.quote li{padding-left:16px;position:relative}
+.quote li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:5px;background:var(--ink);border-radius:50%}
+.quote-h{margin-top:32px;font-size:15px;font-weight:500}
+@media(max-width:960px){.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.duo,.faq{grid-template-columns:1fr}.sectors{grid-template-columns:1fr}.sec{min-height:0}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Pixora<b>.</b> <span style="font-weight:300;color:var(--mute)">· Pantallas LED</span></a>
+    <nav class="scroll" aria-label="Secciones">
+      <a href="#fabrica"><span class="es">Fábrica</span><span class="en">Factory</span></a>
+      <a href="#sectores"><span class="es">Sectores</span><span class="en">Industries</span></a>
+      <a href="#renta"><span class="es">Renta</span><span class="en">Rental</span></a>
+      <a href="#curvas"><span class="es">Curvas</span><span class="en">Curved</span></a>
+      <a href="#pitchfino"><span class="es">Pitch fino</span><span class="en">Fine pitch</span></a>
+      <a href="#transparentes"><span class="es">Transparentes</span><span class="en">Transparent</span></a>
+      <a href="#modulos"><span class="es">Módulos</span><span class="en">Modules</span></a>
+      <a href="#mas"><span class="es">Más</span><span class="en">More</span></a>
+      <a href="#faq"><span class="es">Preguntas</span><span class="en">FAQ</span></a>
+      <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button id="b-es" aria-pressed="true">ES</button>
+      <button id="b-en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+  <div class="txt">
+    <h1><span class="es">Pantallas LED para eventos, escenarios y espacios que se ven</span><span class="en">LED screens for events, stages and spaces that get noticed</span></h1>
+    <p class="lead"><span class="es">Gabinetes de renta, pantallas curvas y transparentes, y módulos para interior y exterior. Directo de fábrica en Shenzhen, con atención local en Ciudad de México.</span><span class="en">Rental cabinets, curved and transparent screens, and indoor and outdoor modules. Factory-direct from Shenzhen, with local service in Mexico City.</span></p>
+    <div class="figs">
+      <div><strong>P2.6–P4.8</strong><span class="es">pitch en gabinetes de renta</span><span class="en">rental cabinet pitches</span></div>
+      <div><strong>3.1–7 kg</strong><span class="es">por gabinete, lo carga una persona</span><span class="en">per cabinet, one-person lift</span></div>
+      <div><strong>~10 s</strong><span class="es">para montar cada gabinete</span><span class="en">to lock in each cabinet</span></div>
+    </div>
+    <div class="cta">
+      <a class="btn" href="#renta"><span class="es">Ver gabinetes de renta</span><span class="en">See rental cabinets</span></a>
+      <a class="btn ghost" href="#contacto"><span class="es">Pedir cotización</span><span class="en">Request a quote</span></a>
+    </div>
+  </div>
+  <div class="pic" role="img" aria-label="Ilustración de una pantalla LED de gabinetes en escenario"><div class="stage"><div class="wall"></div><div class="refl"></div></div></div>
+</div>
+
+<section class="band" id="fabrica">
+  <div class="wrap">
+    <h2><span class="es">Una fábrica especializada en LED, de principio a fin</span><span class="en">A factory that does LED, end to end</span></h2>
+    <p class="lead"><span class="es">Trabajamos con una fábrica aliada en Shenzhen, China, que diseña, produce y prueba sus propias pantallas, con más de 10 productos patentados.</span><span class="en">We work with a partner factory in Shenzhen, China, that designs, builds and tests its own screens, with more than 10 patented products.</span></p>
+    <div class="stats">
+      <div><strong>100+</strong><span class="es">empleados</span><span class="en">employees</span></div>
+      <div><strong>10,000 m²</strong><span class="es">de planta, aprox.</span><span class="en">plant, approx.</span></div>
+      <div><strong>8,000 m²</strong><span class="es">de pantalla al mes</span><span class="en">of screen per month</span></div>
+      <div><strong>10+</strong><span class="es">productos patentados</span><span class="en">patented products</span></div>
+      <div><strong>2016</strong><span class="es">fabricando pantallas LED desde</span><span class="en">making LED screens since</span></div>
+      <div><strong>30+</strong><span class="es">países y regiones con proyectos</span><span class="en">countries and regions served</span></div>
+    </div>
+    <div class="bullets">
+      <p><b><span class="es">Líneas automáticas</span><span class="en">Automated lines</span></b><span class="es">Varias líneas de producción totalmente automáticas y equipo de prueba completo.</span><span class="en">Several fully automatic production lines and full testing equipment.</span></p>
+      <p><b><span class="es">Control de calidad</span><span class="en">Quality control</span></b><span class="es">Sistema de calidad desde diseño y producción hasta instalación, puesta en marcha e inspección final.</span><span class="en">A quality system from design and production through installation, commissioning and final inspection.</span></p>
+      <p><b><span class="es">Imagen sin parpadeo</span><span class="en">Flicker-free image</span></b><span class="es">Control de gris de 16 bits y control de brillo punto por punto para colores limpios aun con poca luz.</span><span class="en">16-bit grayscale and point-by-point brightness control for clean color even at low light.</span></p>
+    </div>
+    <div class="bullets">
+      <p><b><span class="es">Proyecto e ingeniería</span><span class="en">Design and engineering</span></b><span class="es">Diseño de la solución, planos de estructura metálica y recomendaciones de montaje para cada sitio.</span><span class="en">Solution design, steel-structure drawings and installation advice for each site.</span></p>
+      <p><b><span class="es">Puesta en marcha</span><span class="en">Commissioning</span></b><span class="es">Configuración remota, guía en video o envío de ingenieros a sitio para proyectos fuera de China.</span><span class="en">Remote setup, video guidance or engineers on site for projects outside China.</span></p>
+      <p><b><span class="es">Postventa</span><span class="en">After-sales</span></b><span class="es">Kit de refacciones (módulos, fuentes y tarjetas receptoras), mantenimiento programado y renovación de pantallas antiguas.</span><span class="en">Spare-parts kit (modules, power supplies, receiving cards), scheduled maintenance and upgrades of older screens.</span></p>
+    </div>
+    <div class="certs" aria-label="Certificaciones"><span>CE</span><span>FCC</span><span>RoHS</span><span>CCC</span><span>ISO 9001</span></div>
+  </div>
+</section>
+
+<section id="sectores">
+  <div class="wrap">
+    <h2><span class="es">Soluciones por sector</span><span class="en">Solutions by industry</span></h2>
+    <p class="lead"><span class="es">Elige tu tipo de proyecto y te llevamos a las pantallas que mejor le quedan.</span><span class="en">Pick your kind of project and jump to the screens that suit it best.</span></p>
+    <div class="sectors"><a class="sec" href="#modulos"><small>01</small><h3><span class="es">Comercios y edificios emblema</span><span class="en">Retail and landmarks</span></h3><p><span class="es">Pantallas de exterior P5–P10 para fachadas y azoteas, transparentes para aparadores y pantallas publicitarias para tiendas.</span><span class="en">Outdoor P5–P10 screens for façades and rooftops, transparent screens for shop windows, and poster displays for stores.</span></p><span class="go"><span class="es">Ver productos →</span><span class="en">See products →</span></span></a><a class="sec" href="#renta"><small>02</small><h3><span class="es">Escenarios y eventos</span><span class="en">Stage and events</span></h3><p><span class="es">Gabinetes de renta P2.6–P4.8, pantallas curvas y transparentes de renta para conciertos, lanzamientos, expos y giras.</span><span class="en">P2.6–P4.8 rental cabinets, plus curved and transparent rental screens for concerts, launches, expos and tours.</span></p><span class="go"><span class="es">Ver productos →</span><span class="en">See products →</span></span></a><a class="sec" href="#pitchfino"><small>03</small><h3><span class="es">Corporativo y salas de control</span><span class="en">Corporate and control rooms</span></h3><p><span class="es">Pitch fino P1.25–P2.5 a 3,840 Hz para salas de juntas, centros de mando, showrooms y estudios de TV, con operación 24/7.</span><span class="en">P1.25–P2.5 fine pitch at 3,840 Hz for boardrooms, command centers, showrooms and TV studios, built for 24/7 use.</span></p><span class="go"><span class="es">Ver productos →</span><span class="en">See products →</span></span></a><a class="sec" href="#mas"><small>04</small><h3><span class="es">Movilidad y medios</span><span class="en">Mobility and media</span></h3><p><span class="es">Pantallas para techo de taxi, camiones LED para roadshows y pantallas de información en estaciones, aeropuertos y carreteras.</span><span class="en">Taxi-roof screens, LED media trucks for roadshows, and information screens for stations, airports and highways.</span></p><span class="go"><span class="es">Ver productos →</span><span class="en">See products →</span></span></a></div>
+  </div>
+</section>
+
+<section id="renta">
+  <div class="wrap">
+    <h2><span class="es">Gabinetes de renta</span><span class="en">Rental cabinets</span></h2>
+    <p class="lead"><span class="es">Hechos para conciertos, teatro, lanzamientos, expos y auditorios: ligeros, rápidos de armar y listos para colgarse o apilarse, en interior o exterior.</span><span class="en">Built for concerts, theater, launches, expos and auditoriums: light, quick to build and ready to fly or stack, indoors or out.</span></p>
+    <div class="feat">
+      <div><b><span class="es">Aluminio fundido</span><span class="en">Die-cast aluminum</span></b><span class="es">Ultraligero y delgado</span><span class="en">Ultra-light and slim</span></div>
+      <div><b>0.1 mm</b><span class="es">de precisión entre gabinetes</span><span class="en">cabinet-to-cabinet precision</span></div>
+      <div><b><span class="es">Cierre rápido</span><span class="en">Quick locks</span></b><span class="es">Arriba, abajo y a los lados</span><span class="en">Top, bottom and sides</span></div>
+      <div><b><span class="es">Curva o recta</span><span class="en">Curved or flat</span></b><span class="es">Arcos y formas especiales</span><span class="en">Arcs and custom shapes</span></div>
+    </div>
+    <div id="cabs"></div>
+    <ul class="notes">
+      <li><span class="es">Procesador profesional con entradas AV, DP, VGA, DVI, YPbPr, HDMI y SDI.</span><span class="en">Professional video processor with AV, DP, VGA, DVI, YPbPr, HDMI and SDI inputs.</span></li>
+      <li><span class="es">256 niveles de brillo y balance de blancos ajustable, para mezclar lotes distintos en una misma pantalla.</span><span class="en">256 brightness levels and adjustable white balance, so different batches can be mixed in one wall.</span></li>
+      <li><span class="es">Mantenimiento frontal y frente sin tornillos visibles.</span><span class="en">Front service and a screw-free front face.</span></li>
+      <li><span class="es">Se cuelgan, se apilan o se montan en truss de piso; cerraduras de arco para curvas hacia adentro o hacia afuera.</span><span class="en">Fly, stack or floor-truss mount; arc locks for inner or outer curves.</span></li>
+      <li><span class="es">Empaque en flight case con kit de refacciones, listo para giras; control sincronizado con respaldo opcional.</span><span class="en">Flight-case packing with a spare-parts kit, tour-ready; synchronized control with optional backup.</span></li>
+      <li><span class="es">Para conciertos, lanzamientos, expos, eventos deportivos, giras y bodas.</span><span class="en">For concerts, launches, expos, sports events, tours and weddings.</span></li>
+      <li><span class="es">Chips de alta frecuencia: refresco de hasta 4,800 Hz y gris de 16 bits, para cámaras y transmisiones.</span><span class="en">High-refresh driver ICs: up to 4,800 Hz and 16-bit grayscale, ready for cameras and broadcast.</span></li>
+    </ul>
+    <div class="gal" id="gal"></div>
+    <div class="galnav"><button id="gp" aria-label="Anterior">←</button><button id="gn" aria-label="Siguiente">→</button></div>
+  </div>
+</section>
+
+<section class="dark" id="curvas">
+  <div class="wrap fam">
+    <div class="ph">
+      <img src="img/curved_cyl2.jpg" alt="Cilindro LED con gabinetes curvos">
+      <img src="img/flex2.jpg" alt="Módulo LED flexible curvado">
+      <img src="img/flex_hand.jpg" alt="Módulo LED flexible doblado con la mano">
+    </div>
+    <div>
+      <h2><span class="es">Pantallas curvas y flexibles</span><span class="en">Curved and flexible screens</span></h2>
+      <p class="lead"><span class="es">Módulos con circuito flexible que se doblan a la forma que pida el proyecto: cilindros, curvas en S y olas.</span><span class="en">Modules on flexible circuit boards that bend to the shape the project needs: cylinders, S-curves and waves.</span></p>
+      <ul>
+        <li><span class="es">Módulo suave, formas especiales e instalación sencilla.</span><span class="en">Soft modules, unusual shapes, easy installation.</span></li>
+        <li><span class="es">Máscara de silicón: superficie pareja, sin diferencias de color.</span><span class="en">Silicone mask: an even surface with no color shift.</span></li>
+        <li><span class="es">También en gabinete curvo, con conectores rápidos de señal y corriente.</span><span class="en">Also available in curved cabinets with quick-connect signal and power.</span></li>
+        <li><span class="es">Para escenarios, pasarelas, TV, bancos, plazas, centros comerciales, hoteles y bares.</span><span class="en">For stages, fashion shows, TV studios, banks, plazas, malls, hotels and bars.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="transparentes">
+  <div class="wrap">
+    <div class="fam rev">
+      <div class="ph"><img src="img/trent_cube.jpg" alt="Cubo de pantalla LED transparente"><img src="img/transp_jelly.jpg" alt="Pantalla transparente encendida"></div>
+      <div>
+        <h2><span class="es">Pantallas transparentes</span><span class="en">Transparent screens</span></h2>
+        <p class="lead"><span class="es">La imagen parece flotar sobre el vidrio. Durante el día, cuando está apagada, casi no se nota.</span><span class="en">The image seems to float on the glass. Switched off in daytime, it nearly disappears.</span></p>
+        <ul>
+          <li><span class="es">60% o más de transparencia según el modelo, y hasta 75% en la versión de renta, con imagen de hasta 4K.</span><span class="en">60%+ transparency depending on model, up to 75% on the rental version, with images up to 4K.</span></li>
+          <li><span class="es">Se cuelga, se para o se fija directo al vidrio; versiones para interior y exterior.</span><span class="en">Hung, free-standing or fixed straight to the glass; indoor and outdoor versions.</span></li>
+          <li><span class="es">Ligera y delgada, sin estructura de acero; instalación y mantenimiento sencillos.</span><span class="en">Light and thin, no steel frame needed; simple to install and service.</span></li>
+          <li><span class="es">Versión fija para fachadas de vidrio y aparadores, y versión de renta para eventos y stands.</span><span class="en">Fixed version for glass façades and shop windows, and a rental version for events and booths.</span></li>
+          <li><span class="es">Módulo a la medida del vidrio, con uniones sin costura.</span><span class="en">Modules sized to the glass, with seamless joins.</span></li>
+          <li><span class="es">Para fachadas de vidrio, aparadores, agencias de autos, cadenas de tiendas, hoteles y stands; contenido programado y publicado a distancia.</span><span class="en">For glass façades, shop windows, car dealerships, chain stores, hotels and booths; content scheduled and published remotely.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="pitchfino">
+  <div class="wrap">
+    <h2><span class="es">Pitch fino Mini y Micro LED</span><span class="en">Mini and Micro LED fine pitch</span></h2>
+    <p class="lead"><span class="es">Para ver de cerca, de 2 a 5 metros: salas de control, salas de juntas, showrooms y estudios de TV. Del P1.25 al P2.5, a 3,840 Hz.</span><span class="en">For close viewing, 2 to 5 meters: control rooms, boardrooms, showrooms and TV studios. P1.25 to P2.5, at 3,840 Hz.</span></p>
+    <div class="feat">
+      <div><b>3,840 Hz</b><span class="es">sin líneas ni moiré en cámara o celular</span><span class="en">no scan lines or moiré on camera or phone</span></div>
+      <div><b><span class="es">Punto por punto</span><span class="en">Point by point</span></b><span class="es">calibración de brillo y color de fábrica</span><span class="en">factory brightness and color calibration</span></div>
+      <div><b><span class="es">Servicio frontal</span><span class="en">Front service</span></b><span class="es">módulos magnéticos, sin pasillo trasero</span><span class="en">magnetic modules, no rear access needed</span></div>
+      <div><b>16:9 · 32:9</b><span class="es">1920×1080 y 3840×1080 estándar</span><span class="en">1920×1080 and 3840×1080 standard</span></div>
+    </div>
+    <ul class="notes">
+      <li><span class="es">Brillo bajo con alta escala de grises, cómodo para verse por horas; fuente de poder industrial para operar 24/7.</span><span class="en">Low brightness with high grayscale for comfortable all-day viewing; industrial power supply for 24/7 operation.</span></li>
+      <li><span class="es">Módulos rígidos o flexibles: los flexibles hacen esquinas en L, arcos y columnas.</span><span class="en">Rigid or flexible modules: flexible ones make L-corners, arcs and columns.</span></li>
+      <li><span class="es">Varias ventanas de señal en una pantalla y control centralizado de reproducción.</span><span class="en">Multiple signal windows on one wall and centralized playback control.</span></li>
+      <li><span class="es">Gabinetes de aluminio fundido con tolerancias cerradas para uniones parejas; estructura a la medida del sitio.</span><span class="en">Die-cast aluminum cabinets with tight tolerances for even seams; framing built to the site.</span></li>
+    </ul>
+    <ul class="chips">
+      <li><span class="es">Centros de mando</span><span class="en">Command centers</span></li>
+      <li><span class="es">Salas de juntas</span><span class="en">Boardrooms</span></li>
+      <li><span class="es">Showrooms corporativos</span><span class="en">Corporate showrooms</span></li>
+      <li><span class="es">Estudios de TV</span><span class="en">Broadcast studios</span></li>
+      <li><span class="es">Bancos y salas de operación</span><span class="en">Banks and trading floors</span></li>
+      <li><span class="es">Tiendas insignia</span><span class="en">Flagship stores</span></li>
+      <li><span class="es">Auditorios y salones de hotel</span><span class="en">Auditoriums and hotel ballrooms</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="guia">
+  <div class="wrap">
+    <h2><span class="es">¿Qué pitch necesito?</span><span class="en">Which pitch do I need?</span></h2>
+    <p class="lead"><span class="es">Entre más lejos está el público, más grande puede ser el pitch, y más barato el metro cuadrado.</span><span class="en">The farther away the audience, the larger the pitch can be, and the lower the cost per square meter.</span></p>
+    <div class="guide" id="guide"></div>
+  </div>
+</section>
+
+<section class="alt" id="modulos">
+  <div class="wrap">
+    <h2><span class="es">Módulos para interior y exterior</span><span class="en">Indoor and outdoor modules</span></h2>
+    <p class="lead"><span class="es">Para instalaciones fijas: salas de control, salas de juntas, tiendas, fachadas y anuncios. Del pitch 1.25 al 10.</span><span class="en">For fixed installs: control rooms, boardrooms, retail, façades and billboards. Pitch 1.25 to 10.</span></p>
+    <div class="duo">
+      <div><h3><span class="es">Interior fijo</span><span class="en">Fixed indoor</span><em>P1.25–P5</em></h3><ul><li><span class="es">3,840 Hz en P1.25–P2.5: sin líneas ni parpadeo al grabar con celular o cámara.</span><span class="en">3,840 Hz on P1.25–P2.5: no scan lines or flicker on phone or camera.</span></li><li><span class="es">Brillo bajo con alta escala de grises, cómodo para verse por horas.</span><span class="en">Low brightness with high grayscale, comfortable to watch for hours.</span></li><li><span class="es">Gabinetes de aluminio fundido con tolerancias cerradas para uniones parejas.</span><span class="en">Die-cast aluminum cabinets with tight tolerances for even seams.</span></li><li><span class="es">Módulos magnéticos de servicio frontal: los cambia una persona, sin pasillo trasero.</span><span class="en">Magnetic front-service modules: one person swaps them, no rear walkway needed.</span></li><li><span class="es">16:9 y 32:9 (1920×1080, 3840×1080) o la proporción que pida el muro.</span><span class="en">16:9 and 32:9 (1920×1080, 3840×1080), or whatever ratio the wall needs.</span></li><li><span class="es">Interfaces HUB75B y HUB320; gabinete y estructura a la medida del sitio.</span><span class="en">HUB75B and HUB320 interfaces; cabinet and frame built to the site.</span></li></ul><p class="use"><b><span class="es">Usos:</span><span class="en">Uses:</span></b> <span class="es">salas de juntas, showrooms, atrios de centros comerciales, estudios de TV, auditorios escolares y salones de banquetes.</span><span class="en">boardrooms, showrooms, mall atriums, TV studios, school auditoriums and banquet halls.</span></p></div>
+      <div><h3><span class="es">Exterior</span><span class="en">Outdoor</span><em>P5–P10</em></h3><ul><li><span class="es">4,500–5,000 cd/m²: se lee a pleno sol del mediodía.</span><span class="en">4,500–5,000 cd/m²: readable in midday sun.</span></li><li><span class="es">Gabinete IP65 contra agua y polvo; protección reforzada para zonas costeras o húmedas.</span><span class="en">IP65 water- and dust-proof cabinet; extra protection for coastal or humid sites.</span></li><li><span class="es">Sensor de luz y horarios de brillo: baja de noche, y las horas de encendido se ajustan a las reglas locales.</span><span class="en">Light sensor and brightness schedules: dims at night, and on-hours follow local rules.</span></li><li><span class="es">Estructura de acero calculada para el viento del lugar, con ventilación para el calor.</span><span class="en">Steel frame designed for local wind loads, with airflow for the heat.</span></li><li><span class="es">Montaje en esquina, doble cara o siguiendo la forma del edificio.</span><span class="en">Corner, double-sided or building-shaped installs.</span></li><li><span class="es">Reproducción a distancia y administración de varias pantallas desde un solo lugar.</span><span class="en">Remote playback and many screens managed from one place.</span></li></ul><p class="use"><b><span class="es">Usos:</span><span class="en">Uses:</span></b> <span class="es">fachadas y azoteas, zonas comerciales, estaciones, aeropuertos y carreteras, estadios (marcador y perímetro), entradas de parques y espectaculares.</span><span class="en">façades and rooftops, shopping streets, stations, airports and highways, stadiums (scoreboards and perimeter), park entrances and billboards.</span></p></div>
+    </div>
+    <div class="modpics"><img src="img/m_indoor.jpg" alt="Módulo rígido de interior"><img src="img/m_soft.jpg" alt="Módulo flexible"><img src="img/m_outdoor.jpg" alt="Módulo de exterior"></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-hard" aria-selected="true"><span class="es">Interior rígido</span><span class="en">Indoor rigid</span></button>
+      <button role="tab" id="t-soft" aria-selected="false"><span class="es">Interior flexible</span><span class="en">Indoor flexible</span></button>
+      <button role="tab" id="t-out" aria-selected="false"><span class="es">Exterior</span><span class="en">Outdoor</span></button>
+    </div>
+    <div class="scroll"><table><thead><tr>
+      <th>Pitch</th><th><span class="es">Módulo (mm)</span><span class="en">Module (mm)</span></th><th><span class="es">Brillo (cd/m²)</span><span class="en">Brightness (cd/m²)</span></th><th><span class="es">Refresco (Hz)</span><span class="en">Refresh (Hz)</span></th><th><span class="es">Peso</span><span class="en">Weight</span></th><th><span class="es">Resolución</span><span class="en">Resolution</span></th><th><span class="es">Escaneo</span><span class="en">Scan</span></th><th><span class="es">Interfaz</span><span class="en">Interface</span></th>
+    </tr></thead><tbody id="mods"></tbody></table></div>
+    <p class="small"><span class="es">Interior: ángulo de visión 160° × 120°, 16.7 millones de colores, vida útil promedio ≥ 8,000 h sin fallas. Un guion indica un dato que confirmamos al cotizar.</span><span class="en">Indoor: 160° × 120° viewing angle, 16.7 million colors, MTBF ≥ 8,000 h. A dash means a figure we confirm with your quote.</span></p>
+  </div>
+</section>
+
+<section id="mas">
+  <div class="wrap">
+    <h2><span class="es">Más formatos y pantallas a la medida</span><span class="en">More formats and custom screens</span></h2>
+    <p class="lead"><span class="es">Forma, tamaño, pitch y control se definen por proyecto. El exterior puede llevar los colores y el logo de tu marca.</span><span class="en">Shape, size, pitch and control are set per project. The housing can carry your brand's colors and logo.</span></p>
+    <div class="more">
+      <article><img src="img/adm.jpg" alt="Pantalla publicitaria vertical" style="object-fit:contain;padding:16px"><div><h3><span class="es">Pantallas publicitarias (pósters LED)</span><span class="en">LED poster displays</span></h3><p><span class="es">De piso o de pared, con reproductor integrado o publicación por 4G. Video, fotos, texto y audio; contenido programado por horario y administración de varias tiendas desde un solo lugar.</span><span class="en">Floor-standing or wall-mounted, with a built-in player or 4G publishing. Video, images, text and audio; content scheduled by time slot, and many stores managed from one place.</span></p></div></article>
+      <article><img src="img/gob.jpg" alt="Acabados de madera y mármol"><div><h3><span class="es">Pisos LED y acabados madera</span><span class="en">LED floors and wood-finish screens</span></h3><p><span class="es">Piso LED que soporta al menos 1.5 toneladas por m², con sensores de radar, infrarrojo o presión para efectos interactivos y módulos magnéticos. Pantallas con acabado madera que, apagadas, parecen un panel de madera.</span><span class="en">LED floor tiles rated for at least 1.5 tonnes per m², with radar, infrared or pressure sensors for interactive effects and magnetic modules. Wood-finish screens that look like a wood panel when off.</span></p></div></article>
+      <article><img src="img/curved_cab.jpg" alt="Gabinetes curvos para formas especiales"><div><h3><span class="es">Formas especiales</span><span class="en">Special shapes</span></h3><p><span class="es">Columnas cilíndricas, espirales colgantes y esquinas en L para atrios, stands y tiendas insignia. También directorios de centros comerciales.</span><span class="en">Cylindrical columns, hanging spirals and L-shaped corners for atriums, booths and flagship stores. Also mall wayfinding directories.</span></p></div></article>
+      <article><div><h3><span class="es">Publicidad en movimiento</span><span class="en">Mobile advertising</span></h3><p><span class="es">Pantallas para techo de taxi y camiones con pantalla LED para roadshows y promociones itinerantes.</span><span class="en">Taxi-roof screens and LED media trucks for roadshows and moving promotions.</span></p></div></article>
+    </div>
+    <h3 style="margin-top:96px"><span class="es">Tipos de proyecto realizados</span><span class="en">Project types delivered</span></h3>
+    <ul class="chips">
+      <li><span class="es">Pantalla de esquina en fachada</span><span class="en">Corner façade screen</span></li>
+      <li><span class="es">Pantalla vertical en atrio comercial</span><span class="en">Vertical atrium screen in a mall</span></li>
+      <li><span class="es">Pantalla principal de teatro</span><span class="en">Theater main stage screen</span></li>
+      <li><span class="es">Columna cilíndrica en atrio</span><span class="en">Cylindrical atrium column</span></li>
+      <li><span class="es">Esquina en L interior</span><span class="en">Indoor L-corner</span></li>
+      <li><span class="es">Espiral colgante</span><span class="en">Hanging spiral</span></li>
+      <li><span class="es">Muro de pitch fino</span><span class="en">Fine-pitch video wall</span></li>
+      <li><span class="es">Sala de conferencias y lobby de gobierno (2026)</span><span class="en">Government conference hall and lobby (2026)</span></li>
+      <li><span class="es">Techo de taxi y camión publicitario</span><span class="en">Taxi roofs and media trucks</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2><span class="es">Preguntas frecuentes</span><span class="en">Frequently asked questions</span></h2>
+    <div class="faq"><details><summary><span class="es">¿Qué pitch elijo?</span><span class="en">Which pitch should I choose?</span></summary><p><span class="es">En interior: P1.25–P1.86 para ver a 2–3 m, P2–P2.5 para 3–5 m y P3–P5 a más de 5 m. En exterior, P5–P10. Mándanos la medida del muro y la distancia del público y te proponemos resolución y armado de gabinetes.</span><span class="en">Indoors: P1.25–P1.86 for 2–3 m viewing, P2–P2.5 for 3–5 m and P3–P5 beyond 5 m. Outdoors, P5–P10. Send the wall size and audience distance and we'll propose a resolution and cabinet layout.</span></p></details><details><summary><span class="es">¿Se puede hacer 16:9 o 32:9?</span><span class="en">Can it be 16:9 or 32:9?</span></summary><p><span class="es">Sí. Las más comunes son 1920×1080 y 3840×1080, y también se arman proporciones a la medida del muro.</span><span class="en">Yes. The usual ones are 1920×1080 and 3840×1080, and custom ratios can be built to fit the wall.</span></p></details><details><summary><span class="es">¿Cómo se da mantenimiento?</span><span class="en">How is it serviced?</span></summary><p><span class="es">En interior, los módulos son magnéticos y se quitan por el frente con una herramienta; lo hace una persona. Servicio trasero según el proyecto. Los gabinetes de renta son de servicio trasero, con frontal según el proyecto.</span><span class="en">Indoors, modules are magnetic and come off from the front with a tool; one person can do it. Rear service is available per project. Rental cabinets are rear-service, with front service per project.</span></p></details><details><summary><span class="es">¿El brillo de una pantalla exterior molesta de noche?</span><span class="en">Will an outdoor screen be too bright at night?</span></summary><p><span class="es">No tiene por qué: el sensor de luz y los horarios de brillo la bajan a un nivel cómodo de noche, y las horas de encendido se ajustan a las reglas locales.</span><span class="en">It shouldn't: the light sensor and brightness schedules lower it to a comfortable level at night, and on-hours can follow local rules.</span></p></details><details><summary><span class="es">¿Qué protección tiene en exterior?</span><span class="en">How weatherproof is it outdoors?</span></summary><p><span class="es">Normalmente IP65. La configuración final depende de la orientación y del sitio, y en zonas costeras o húmedas se refuerza.</span><span class="en">Usually IP65. The final setup depends on orientation and site, with extra protection for coastal or humid areas.</span></p></details><details><summary><span class="es">¿Quién diseña la estructura de acero?</span><span class="en">Who designs the steel structure?</span></summary><p><span class="es">La fábrica entrega recomendaciones de diseño y planos de estructura. El suministro del acero y la instalación los confirmamos en cada cotización.</span><span class="en">The factory provides structural recommendations and drawings. Steel supply and installation are confirmed in each quote.</span></p></details><details><summary><span class="es">¿Los gabinetes de renta se pueden curvar?</span><span class="en">Can rental cabinets be curved?</span></summary><p><span class="es">Sí. Las cerraduras de arco ajustan curvas hacia adentro o hacia afuera. El ángulo exacto y el radio mínimo dependen del modelo y de la estructura.</span><span class="en">Yes. Arc locks set inner or outer curves. The exact angle and minimum radius depend on the cabinet model and the structure.</span></p></details><details><summary><span class="es">¿Cómo viaja el equipo en una gira?</span><span class="en">How does touring gear travel?</span></summary><p><span class="es">En flight cases para carga aérea, según el número de gabinetes y el transporte. Se puede sumar un kit de refacciones con módulos, fuentes y tarjetas receptoras para cambios rápidos en sitio.</span><span class="en">In air-freight flight cases sized to the cabinet count and transport. A spare kit with modules, power supplies and receiving cards can be added for quick on-site swaps.</span></p></details><details><summary><span class="es">¿Qué formas hacen los módulos flexibles?</span><span class="en">What shapes can flexible modules make?</span></summary><p><span class="es">Esquinas en L, arcos hacia adentro y hacia afuera, y columnas. El radio y los ángulos dependen de la estructura del proyecto.</span><span class="en">L-corners, inner and outer arcs, and columns. Radius and angles depend on the project's structure.</span></p></details><details><summary><span class="es">¿Una sala de control puede operar 24/7?</span><span class="en">Can a control room run 24/7?</span></summary><p><span class="es">Sí. Usa fuente de poder industrial y brillo bajo con alta escala de grises, con ajuste de temperatura de color y de pérdida de brillo para operación continua.</span><span class="en">Yes. It uses industrial power supplies and low-brightness, high-grayscale driving, with color-temperature and brightness-decay adjustment for continuous use.</span></p></details><details><summary><span class="es">¿La pantalla transparente quita luz?</span><span class="en">Does a transparent screen block light?</span></summary><p><span class="es">Muy poca: tiene 60% o más de transparencia y apagada casi no se ve.</span><span class="en">Very little: it is 60%+ transparent and nearly invisible when off.</span></p></details><details><summary><span class="es">¿Se instala sobre el vidrio que ya tengo?</span><span class="en">Can it go on my existing glass?</span></summary><p><span class="es">Sí, sin obra mayor. La forma de fijarla depende del grosor del vidrio y del sitio. Para exterior hay modelos con más brillo y protección.</span><span class="en">Yes, without major work. The fixing method depends on glass thickness and the site. Outdoor models come with more brightness and protection.</span></p></details><details><summary><span class="es">¿Cómo se cotiza una forma especial?</span><span class="en">How is a special shape quoted?</span></summary><p><span class="es">Mándanos el lugar, las medidas de la forma, la distancia de vista y referencias visuales. Con eso proponemos pitch, división de gabinetes y estructura, y cotizamos.</span><span class="en">Send the location, shape dimensions, viewing distance and visual references. From that we propose pitch, cabinet split and structure, and quote.</span></p></details><details><summary><span class="es">¿Cómo se cambia el contenido de una pantalla publicitaria?</span><span class="en">How is content updated on a poster display?</span></summary><p><span class="es">En el reproductor integrado, o a distancia por 4G o red, con horarios y administración de varias tiendas desde un solo lugar.</span><span class="en">On the built-in player, or remotely over 4G or the network, with schedules and many stores managed from one place.</span></p></details></div>
+  </div>
+</section>
+
+<section class="band" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <h2><span class="es">Cuéntanos de tu próximo evento</span><span class="en">Tell us about your next event</span></h2>
+      <p class="lead"><span class="es">Dinos el tamaño de pantalla, el lugar y la fecha, y te mandamos opciones de pitch, gabinete y precio por m².</span><span class="en">Share the screen size, venue and date, and we'll send pitch, cabinet and price-per-m² options.</span></p>
+      <p class="quote-h"><span class="es">Para cotizar más rápido, mándanos:</span><span class="en">To get a faster quote, send us:</span></p><ul class="quote"><li><span class="es">El lugar y si es interior o exterior; en fachadas, hacia dónde da.</span><span class="en">The venue and whether it's indoor or outdoor; for façades, which way it faces.</span></li><li><span class="es">El tamaño de la pantalla, o las medidas del muro, el escenario o el vidrio.</span><span class="en">The screen size, or the wall, stage or glass dimensions.</span></li><li><span class="es">A qué distancia estará el público.</span><span class="en">How far away the audience will be.</span></li><li><span class="es">Tipo de evento y fechas, o tu plan de gira.</span><span class="en">Event type and dates, or your tour plan.</span></li><li><span class="es">Para formas especiales, referencias visuales.</span><span class="en">For special shapes, visual references.</span></li></ul>
+    </div>
+    <div class="card">
+      <dl>
+        <dt><span class="es">Agencia</span><span class="en">Agency</span></dt><dd>Pixora</dd>
+        <dt><span class="es">Contacto</span><span class="en">Contact</span></dt><dd>Tingting Zhao</dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/525543670823" target="_blank" rel="noopener">+52 55 4367 0823</a></dd>
+        <dt><span class="es">Correo</span><span class="en">Email</span></dt><dd><a href="mailto:tingtingz.business@gmail.com">tingtingz.business@gmail.com</a></dd>
+        <dt><span class="es">Ciudad</span><span class="en">City</span></dt><dd>Ciudad de México</dd>
+      </dl>
+    </div>
+    <ol class="flow" aria-label="Proceso"><li><b><span class="es">Cuéntanos tu proyecto</span><span class="en">Tell us your project</span></b><span class="es">Tamaño de pantalla, lugar, fecha y distancia del público.</span><span class="en">Screen size, venue, date and audience distance.</span></li><li><b><span class="es">Recibe tu propuesta</span><span class="en">Get your proposal</span></b><span class="es">Pitch, tipo de gabinete, plano de la pantalla y precio por m².</span><span class="en">Pitch, cabinet type, screen layout and price per m².</span></li><li><b><span class="es">Confirma el pedido</span><span class="en">Confirm the order</span></b><span class="es">Revisamos juntos especificaciones y tiempos antes de fabricar.</span><span class="en">We review specs and timing together before production.</span></li><li><b><span class="es">Fabricación y pruebas</span><span class="en">Production and testing</span></b><span class="es">La fábrica produce y prueba cada pantalla antes de enviarla.</span><span class="en">The factory builds and tests every screen before shipping.</span></li></ol>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="es">Fabricado por nuestra fábrica aliada en Shenzhen, China. Especificaciones según la ficha técnica y la información más reciente del fabricante; las confirmamos en cada cotización.</span>
+    <span class="en">Made by our partner factory in Shenzhen, China. Specifications from the manufacturer's data sheet and latest product information; we confirm them with every quote.</span>
+  </div>
+</footer>
+
+<script>
+{
+const L = (es, en) => `<span class="es">${es}</span><span class="en">${en}</span>`;
+
+const pitches = [
+  {p:"P2.6", full:"2.604 mm", dens:"147,456", es:"Máxima nitidez para tomas cercanas y cámaras.", en:"Sharpest option for close viewing and cameras.", cabs:[
+    {img:"c_p2604_1000", name:"1000M", size:"500 × 1000 × 63", kg:"7", mods:"8", col:["Negro","Black"]},
+    {img:"c_p2604_500", name:"500MAX", size:"500 × 500 × 68", kg:"3.4", mods:"4", col:["Negro","Black"]}]},
+  {p:"P2.9", full:"2.976 mm", dens:"112,896", es:"El estándar para escenarios y eventos corporativos.", en:"The go-to for stages and corporate events.", cabs:[
+    {img:"c_p2976_1000", name:"1000MAX", size:"500 × 1000", kg:"5.8", mods:"8", col:["Negro","Black"]},
+    {img:"c_p2976_500", name:"500Star", size:"500 × 500 × 63", kg:"3.75", mods:"4", col:["Negro","Black"]}]},
+  {p:"P3.9", full:"3.91 mm", dens:"65,536", es:"Gran formato para conciertos y espacios amplios.", en:"Large format for concerts and big venues.", cabs:[
+    {img:"c_p391_1000", name:"1000Star", size:"500 × 1000 × 63", kg:"5.8", mods:"8", col:["Negro","Black"]},
+    {img:"c_p391_500", name:"500U", size:"500 × 500 × 55", kg:"3.1", mods:"4", col:["Plata","Silver"]}]},
+  {p:"P4.8", full:"4.81 mm", dens:"43,264", es:"Para ver a distancia, en interior o exterior.", en:"For long viewing distances, indoors or out.", cabs:[
+    {img:"c_p481_1000", name:"1000U", size:"500 × 1000 × 55", kg:"4.95", mods:"8", col:["Plata","Silver"]},
+    {img:"c_p481_500", name:"500U", size:"500 × 500 × 55", kg:"3.2", mods:"4", col:["Plata","Silver"]}]}
+];
+
+document.getElementById("cabs").innerHTML = pitches.map(g => `
+  <div class="pitch">
+    <div class="pitch-h"><h3><em>${g.p}</em></h3><p>${L(g.es, g.en)} · ${g.full} · ${g.dens} ${L("puntos/m²","dots/m²")}</p></div>
+    <div class="cabs">${g.cabs.map(c => `
+      <div class="cab">
+        <div class="im"><img src="img/${c.img}.jpg" alt="${g.p} ${c.name}" loading="lazy"></div>
+        <div><h4>${g.p} · ${c.name}</h4><dl>
+          <dt>${L("Gabinete","Cabinet")}</dt><dd>${c.size} mm</dd>
+          <dt>${L("Módulos","Modules")}</dt><dd>${c.mods} × 250 × 250 mm</dd>
+          <dt>${L("Peso","Weight")}</dt><dd>${c.kg} kg</dd>
+          <dt>${L("Color","Color")}</dt><dd>${L(c.col[0], c.col[1])}</dd>
+          <dt>${L("Uso","Use")}</dt><dd>${L("Interior y exterior","Indoor and outdoor")}</dd>
+          <dt>${L("Montaje","Rigging")}</dt><dd>${L("Colgado o fijo","Flown or fixed")}</dd>
+        </dl></div>
+      </div>`).join("")}</div>
+  </div>`).join("") + `<p class="small">${L("Peso sin accesorios ni fuente de poder. Cada gabinete incluye placa de puerta, manija, pernos guía, placas de unión y cierres rápidos.","Weight without accessories or power supply. Each cabinet comes with door plate, handle, locating pins, connecting plates and quick locks.")}</p>`;
+
+const gal = [
+  ["rent_stage","Escenario al aire libre","Outdoor stage"],
+  ["rent_mid2","Fondo de escenario","Stage backdrop"],
+  ["rent_hall1","Pantalla de gran formato","Large-format wall"],
+  ["rent_hall2","Salón de conferencias","Conference hall"]
+];
+const g = document.getElementById("gal");
+g.innerHTML = gal.map(x => `<figure><img src="img/${x[0].includes(".") ? x[0] : x[0] + ".jpg"}" alt="${x[1]}" loading="lazy"><figcaption>${L(x[1], x[2])}</figcaption></figure>`).join("");
+const step = d => g.scrollBy({left: d * (g.querySelector("figure").offsetWidth + 14), behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"});
+document.getElementById("gp").onclick = () => step(-1);
+document.getElementById("gn").onclick = () => step(1);
+g.tabIndex = 0;
+g.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+
+const mods = {
+  hard: [
+    ["P1.25","200 × 150","≥ 400","≥ 3,840","0.28 kg","160×120","1/60","HUB75B"],
+    ["P1.25","320 × 160","≥ 500","≥ 3,840","0.55 kg","256×128","1/64","HUB320"],
+    ["P1.538","320 × 160","≥ 400","≥ 3,840","0.5 kg","208×104","1/60","HUB75B"],
+    ["P1.562","200 × 150","≥ 500","3,840","75 g","128×96","1/48","HUB75B"],
+    ["P1.86","320 × 160","≥ 400","≥ 3,840","0.37 kg","172×86","1/43","HUB75B"],
+    ["P2","320 × 160","≥ 400","≥ 3,840","0.39 kg","160×80","1/40","HUB75B"],
+    ["P2","256 × 128","≥ 400","≥ 3,840","0.28 kg","128×64","1/32","HUB75B"],
+    ["P2.5","160 × 160","≥ 400","3,840","0.2 kg","64×64","1/32","HUB75B"],
+    ["P2.5","320 × 160","≥ 500","3,840","0.4 kg","128×64","1/32","HUB75B"],
+    ["P3","192 × 192","≥ 500","1,920","—","64×64","1/32","HUB75B"],
+    ["P4","128 × 128","≥ 280","≥ 1,920","—","—","—","—"],
+    ["P4","256 × 128","≥ 280","≥ 1,920","0.18 kg","64×32","1/32","HUB75B"],
+    ["P4","256 × 256","≥ 280","≥ 1,920","0.32 kg","64×64","1/32","HUB75B"],
+    ["P5","320 × 160","≥ 400","1,920","0.25 kg","64×32","1/16","HUB75B"]
+  ],
+  soft: [
+    ["P1.25","320 × 160","≥ 500","3,840","300 g","256×128","1/64","HUB320"],
+    ["P1.562","200 × 150","≥ 500","≥ 3,840","75 g","128×96","1/48","HUB75B"],
+    ["P1.86","320 × 160","≥ 400","≥ 3,840","256.5 g","172×86","1/43","HUB75B"],
+    ["P1.875","240 × 120","≥ 400","3,840","205 g","128×64","1/32","HUB75B"],
+    ["P2","240 × 120","≥ 400","≥ 1,920","190 g","—","—","—"],
+    ["P2","320 × 160","≥ 400","≥ 3,840","256.5 g","160×80","1/40","HUB75B"],
+    ["P2.5","240 × 120","≥ 500","≥ 1,920","180.5 g","—","—","—"],
+    ["P2.5","320 × 160","≥ 500","3,840","226 g","128×64","1/32","HUB75B"],
+    ["P3","192 × 192","≥ 500","≥ 1,920","96 g","—","—","—"],
+    ["P3","240 × 120","≥ 500","≥ 1,920","167.5 g","—","—","—"],
+    ["P3.076","320 × 160","≥ 500","≥ 1,920","263 g","—","—","—"],
+    ["P4","256 × 128","≥ 400","≥ 1,920","166.5 g","—","—","—"],
+    ["P4","320 × 160","≥ 400","≥ 1,920","234 g","—","—","—"],
+    ["P5","320 × 160","≥ 400","≥ 1,920","201.5 g","—","—","—"]
+  ],
+  out: [
+    ["P2.5","320 × 160","> 5,500","—","—","—","—","—"],
+    ["P3","320 × 160","> 5,500","—","—","—","—","—"],
+    ["P4","320 × 160","≥ 4,500","≥ 1,920","0.42 kg","—","—","—"],
+    ["P4","256 × 128","≥ 4,500","≥ 1,920","0.27 kg","—","—","—"],
+    ["P5","320 × 160","≥ 4,500","1,920","0.41 kg","64×32","1/8","HUB75B"],
+    ["P6","192 × 192","≥ 4,500","≥ 1,920","0.28 kg","32×32","1/8","HUB75B"],
+    ["P10","320 × 160","≥ 5,000","≥ 1,920","0.39 kg","32×16","1/2","HUB75B"],
+    ["P10 4S","320 × 160","≥ 5,000","≥ 1,920","0.39 kg","—","—","—"]
+  ]
+};
+const guide = [
+  ["< 3 m","P1.25–P1.86","Salas de juntas, showrooms, centros de control","Boardrooms, showrooms, control rooms"],
+  ["3–5 m","P2–P2.5","Centros comerciales, lobbies, tiendas","Malls, lobbies, stores"],
+  ["5–10 m","P3–P4","Auditorios, atrios, escenarios","Auditoriums, atriums, stages"],
+  ["10–30 m","P5–P6","Fachadas, plazas, cruceros","Façades, plazas, intersections"],
+  ["> 30 m","P8–P10","Carreteras, espectaculares, edificios emblema","Highways, billboards, landmarks"]
+];
+document.getElementById("guide").innerHTML = guide.map((r,i) => `<div class="row"><div class="d">${r[0]}</div><div class="bar2" style="width:${52 + i*12}%"><b>${r[1]}</b><span>${L(r[2], r[3])}</span></div></div>`).join("");
+
+const tb = document.getElementById("mods");
+const tabs = {hard:"t-hard", soft:"t-soft", out:"t-out"};
+const show = k => {
+  tb.innerHTML = mods[k].map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("");
+  for (const [n, id] of Object.entries(tabs)) document.getElementById(id).setAttribute("aria-selected", n === k);
+};
+for (const [n, id] of Object.entries(tabs)) document.getElementById(id).onclick = () => show(n);
+show("hard");
+
+const setLang = l => {
+  document.documentElement.lang = l;
+  document.getElementById("b-es").setAttribute("aria-pressed", l === "es");
+  document.getElementById("b-en").setAttribute("aria-pressed", l === "en");
+  document.title = l === "es" ? "Catálogo de pantallas LED" : "LED screen catalog";
+  try { localStorage.setItem("lang", l); } catch (e) {}
+};
+document.getElementById("b-es").onclick = () => setLang("es");
+document.getElementById("b-en").onclick = () => setLang("en");
+let saved = "es";
+try { saved = localStorage.getItem("lang") || "es"; } catch (e) {}
+setLang(saved === "en" ? "en" : "es");
+}
+</script>
+</body>
+</html>
