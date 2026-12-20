@@ -1,5 +1,5 @@
-# Pixora · Catálogo de pantallas LED
+# Pixora · LED Screen Catalog
 
-Página estática (HTML + imágenes) del catálogo de pantallas LED de Pixora, en español e inglés.
+A static web page (HTML and images) showing Pixora's LED screen catalog, in Spanish and English.
 
-Para verla, abre `index.html` en el navegador. Se puede publicar tal cual en GitHub Pages, Netlify o Cloudflare.
+To view it, open `index.html` in a browser. It can be published as-is on GitHub Pages, Netlify or Cloudflare.
